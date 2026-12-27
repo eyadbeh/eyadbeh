@@ -1,7 +1,7 @@
 <br clear="both">
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Sixtyfour&size=22&duration=3000&pause=1000&color=84AE92&center=true&vCenter=true&width=750&lines=%F0%9F%A5%87+Just+Chilling+%26+Building+Code;%F0%9F%A5%87+Welcome+to+My+Dev+Playground" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Sixtyfour&size=22&duration=3000&pause=1000&color=84AE92&center=true&vCenter=true&width=750&lines=Backend-Focused+Full+Stack+Developer;PHP+%7C+Laravel+%7C+MySQL+%7C+RabbitMQ" />
 </div>
 
 <br clear="both">
@@ -20,19 +20,23 @@
 <br clear="both">
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=theahmedhany.theahmedhany&style=social" />
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/theahmedhany?style=social" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Contributions-365%2B-brightgreen" />
-</div>
-
-<br clear="both">
-
-<div align="center">
   <a href="https://stats.hyo.dev/stats/eyadbeh"><img src="https://stats.hyo.dev/api/github-stats-advanced?login=eyadbeh" width="600" /></a>
   <a href="https://stats.hyo.dev/stats/eyadbeh"><img src="https://stats.hyo.dev/api/github-trophies?login=eyadbeh" width="600" /></a>
 </div>
+<br>
+
+---
+
+<h3 align="left">Selected Projects</h3>
+
+| Project | What it does |
+|---|---|
+| [laravel-rabbitmq-microservices](https://github.com/eyadbeh/laravel-rabbitmq-microservices) | Two Laravel services that reserve stock over RabbitMQ, with a transactional outbox, retries and duplicate handling |
+| [supportHub](https://github.com/eyadbeh/supportHub) | Help desk with a Laravel API and a React app, with roles and department access |
+| [aura](https://github.com/eyadbeh/aura) | Arabic and English online store in Laravel, with Paymob and cash on delivery |
+| [openclaw-assignment](https://github.com/eyadbeh/openclaw-assignment) | AI code reviewer that changes files only after a person approves |
+| [digital-wallet-coding-challenge](https://github.com/eyadbeh/digital-wallet-coding-challenge) | Bank webhooks processed in a queue, without duplicate transactions |
+
 <br>
 
 ---
